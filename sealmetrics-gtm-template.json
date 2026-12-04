@@ -35,7 +35,7 @@
             "value": "false"
           }
         ],
-        "firingTriggerId": ["2"],
+        "firingTriggerId": ["6"],
         "tagFiringOption": "ONCE_PER_EVENT",
         "monitoringMetadata": {
           "type": "MAP"
@@ -115,6 +115,13 @@
       }
     ],
     "trigger": [
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "triggerId": "6",
+        "name": "Initialization",
+        "type": "INIT"
+      },
       {
         "accountId": "0",
         "containerId": "0",

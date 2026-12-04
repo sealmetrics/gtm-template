@@ -33,7 +33,7 @@ Track page visits:
 3. **Account ID**: Your Sealmetrics Account ID
 4. **Pixel URL**: Leave default (`https://t.sealmetrics.com`) unless using a custom domain
 5. **Content Grouping** (optional): Page category (e.g., "blog", "product")
-6. **Trigger**: All Pages
+6. **Trigger**: Initialization (`gtm.init`). It fires before any other tag, so visitors who leave within a second are still counted. Do not use All Pages / Page View: that trigger fires later, after the page has loaded.
 
 The tracker automatically handles SPA navigation (History API), so you only need one pageview tag.
 
